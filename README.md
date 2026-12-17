@@ -59,7 +59,7 @@ Hands-on labs and challenges across **PortSwigger Web Security Academy**, **Hack
 ### Connect
 
 - **LinkedIn:** www.linkedin.com/in/rohan-upadhyay-778532220
-- **Email:** rohanupadhyay75@gmail.com
+
 <!--
 **ghostresearcher-source/ghostresearcher-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
